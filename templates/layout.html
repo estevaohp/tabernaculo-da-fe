@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tabernáculo da Fé São Mateus</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container">
+
+            <h1>Tabernáculo da Fé São Mateus</h1>
+
+        </div>
+
+    </header>
+
+    <!-- NAV -->
+    <nav class="navbar">
+
+        <div class="container">
+
+            <ul class="menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/historico">Histórico</a></li>
+                <li><a href="/doutrina">Doutrina</a></li>
+                <li><a href="/contato">Contato</a></li>
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!-- CONTEÚDO DAS PÁGINAS -->
+    <main class="main-content">
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <h3>Tabernáculo da Fé São Mateus</h3>
+
+            <p>
+                R. Embaixador Ildefonso Falcão, 282 - Cidade São Mateus,
+                São Paulo - SP, 03964-020
+            </p>
+
+            <p>Canal Oficial</p>
+
+            <p>
+                <a href="https://www.youtube.com/@tabernaculodafesaomateus" target="_blank">
+                    Youtube - Tabernáculo da Fé São Mateus
+                </a>
+            </p>
+
+            <p class="versiculo">
+                "Jesus Cristo é o mesmo ontem, hoje e eternamente."
+                <br>
+                Hebreus 13:8
+            </p>
+
+            <p>
+                © 2026 Todos os direitos reservados
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+# Ambiente virtual
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados
+database/*.db
+*.sqlite3
+
+# Variáveis de ambiente
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+venv/
+__pycache__/
+*.pyc
+
+database/igreja.db
+
+.vscode/
+.idea/
+.env

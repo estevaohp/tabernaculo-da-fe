@@ -1,0 +1,67 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<div class="container">
+
+    <h2>Painel Administrativo</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>🙏 Pedidos de Oração</h3>
+
+            <p>Visualize todos os pedidos enviados.</p>
+
+            <a href="/admin/pedidos" class="btn">
+                Acessar
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📩 Mensagens de Contato</h3>
+
+            <p>Veja as mensagens recebidas pelo site.</p>
+
+            <a href="/admin/contatos" class="btn">
+                Acessar
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📢 Avisos</h3>
+
+            <p>Gerencie os avisos exibidos na página inicial.</p>
+
+            <a href="/admin/avisos" class="btn">
+                Acessar
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🚪 Sair</h3>
+
+            <p>Encerrar sessão administrativa.</p>
+
+            <a href="/admin/logout" class="btn">
+                Sair
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<div class="container">
+
+    <h2>📢 Avisos da Igreja</h2>
+
+    <div class="admin-top-actions">
+
+        <a href="/admin" class="btn">
+            Voltar ao Painel
+        </a>
+
+        <a href="/admin/novo-aviso" class="btn">
+            Novo Aviso
+        </a>
+
+    </div>
+
+    <div class="table-container">
+
+        <table class="table-admin">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Título</th>
+                    <th>Mensagem</th>
+                    <th>Data</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for aviso in avisos %}
+
+                <tr>
+                    <td>{{ aviso[0] }}</td>
+                    <td>{{ aviso[1] }}</td>
+                    <td>{{ aviso[2] }}</td>
+                    <td>{{ aviso[3] }}</td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<div class="container">
+
+    <h2>Pedidos de Oração</h2>
+
+    <div class="admin-top-actions">
+
+        <a href="/admin/logout" class="btn">
+            Sair do Sistema
+        </a>
+
+    </div>
+
+    <div class="table-container">
+
+        <table class="table-admin">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Telefone</th>
+                    <th>Pedido</th>
+                    <th>Data</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for pedido in pedidos %}
+
+                <tr>
+                    <td>{{ pedido[0] }}</td>
+                    <td>{{ pedido[1] }}</td>
+                    <td>{{ pedido[2] }}</td>
+                    <td>{{ pedido[3] }}</td>
+                    <td>{{ pedido[4] }}</td>
+
+                    <td>
+                        <a href="/admin/excluir-pedido/{{ pedido[0] }}" class="btn-danger">
+                            Excluir
+                        </a>
+                    </td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</main>
+
+{% endblock %}

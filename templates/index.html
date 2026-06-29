@@ -1,0 +1,101 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<section class="hero">
+
+    <div class="hero-overlay">
+
+        <div class="container">
+
+            <h2>Tabernáculo da Fé São Mateus</h2>
+
+            <p>
+                Jesus Cristo é o mesmo ontem,
+                hoje e eternamente.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="/historico" class="btn">Nossa História</a>
+
+                <a href="/contato" class="btn">Contato</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<hr>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>Horários dos Cultos</h3>
+
+        <p>
+            Domingo às 09h00 e às 18h00<br>
+            Quarta-feira às 18h30
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Canal no YouTube</h3>
+
+        <p>
+            Acompanhe nossos cultos ao vivo
+        </p>
+
+        <a
+            href="https://www.youtube.com/@tabernaculodafesaomateus"
+            target="_blank"
+            class="btn"
+        >
+            Acessar Canal
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>História do Ministério Fé para Vencer</h3>
+
+        <p>
+            Conheça nossa trajetória.
+        </p>
+
+        <a href="/historico" class="btn">Histórico</a>
+    </div>
+
+</section>
+
+<hr>
+
+<section class="form-pedido">
+
+    <div class="pedido-box">
+        <h2>Pedidos de Oração</h2>
+
+        <p>
+            Envie o seu pedido de oração. A igreja estará intercedendo por você.
+        </p>
+
+        <form method="POST" class="pedido-form">
+
+            <input type="text" name="nome" placeholder="Seu Nome" required>
+
+            <input type="text" name="telefone" placeholder="Telefone" required>
+
+            <textarea name="pedido" placeholder="Escreva seu pedido de oração" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</section>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<div class="container">
+
+    <h2>História do Ministério Fé para Vencer o Mundo</h2>
+
+    <p>
+        O Tabernáculo da Fé São Mateus faz parte do Ministério
+        Fé para Vencer o Mundo, comprometido com a pregação do Evangelho
+        de Jesus Cristo e trazendo de volta a Palavra Original.
+    </p>
+
+    <p>
+        Ao longo dos anos, a igreja tem trabalhado para anunciar a mensagem
+        de salvação, promover a comunhão entre os irmãos e fortalecer a fé
+        daqueles que buscam conhecer mais a Deus.
+    </p>
+
+    <p>
+        Nossa congregação em São Mateus tem sido um lugar de adoração,
+        ensino bíblico, oração e crescimento espiritual, acolhendo pessoas e
+        famílias que desejam servir ao Senhor.
+    </p>
+
+    <p>
+        Para conhecer a história completa do Ministério Tabernáculo da Fé,
+        acesse o conteúdo oficial:
+    </p>
+
+    <a
+        href="https://tabernaculodafe.org.br/historia_da_igreja"
+        target="_blank"
+        class="btn"
+    >
+        Conhecer História Completa
+    </a>
+
+    <hr>
+
+    <h2>Galeria de Fotos</h2>
+
+    <div class="galeria">
+
+        <img src="{{ url_for('static', filename='images/galeria1.png') }}" alt="Foto da igreja 1">
+
+        <img src="{{ url_for('static', filename='images/galeria2.jpeg') }}" alt="Foto da igreja 2">
+
+        <img src="{{ url_for('static', filename='images/galeria3.jpeg') }}" alt="Foto da igreja 3">
+
+    </div>
+
+</div>
+
+</main>
+
+{% endblock %}

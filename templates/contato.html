@@ -1,0 +1,86 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<main>
+
+<div class="container">
+
+    <h2>Contato</h2>
+
+    <div class="form-contato">
+
+        <form method="POST" action="/contato">
+
+            <label>Nome</label>
+            <input type="text" name="nome" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Telefone</label>
+            <input type="text" name="telefone" required>
+
+            <label>Assunto</label>
+            <input type="text" name="assunto" required>
+
+            <button type="submit">Enviar Mensagem</button>
+
+        </form>
+
+    </div>
+
+    <hr>
+
+    <h2>Informações da Igreja</h2>
+
+    <div class="info-contato">
+
+        <p>
+            📍 <strong>Endereço:</strong><br>
+            Rua Embaixador Ildefonso Falcão, 282<br>
+            São Mateus - São Paulo/SP
+        </p>
+
+        <p>
+            📞 <strong>Telefone:</strong><br>
+            (11) 99866-1772
+        </p>
+
+        <p>
+            📱 <strong>WhatsApp:</strong><br>
+            (11) 99866-1772
+        </p>
+
+        <p>
+            📺 <strong>YouTube:</strong><br>
+            <a href="https://www.youtube.com/@tabernaculodafesaomateus" target="_blank">
+                Canal Oficial
+            </a>
+        </p>
+
+    </div>
+
+    <hr>
+
+    <h2>Como Chegar</h2>
+
+    <div class="mapa">
+
+    <iframe
+        src="https://www.google.com/maps?q=Rua%20Embaixador%20Ildefonso%20Falc%C3%A3o%20282%20S%C3%A3o%20Paulo%20SP&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+</div>
+
+</div>
+
+</main>
+
+{% endblock %}
